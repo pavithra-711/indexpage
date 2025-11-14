@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pavithra | Creative Portfolio</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        font-family: 'Montserrat', sans-serif;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background: linear-gradient(-45deg, #ff6ad5, #9c6bff, #4ecbff, #ffb86c);
+        background-size: 600% 600%;
+        animation: bgMove 12s infinite alternate;
+        color: #fff;
+    }
+
+    @keyframes bgMove {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    /* HEADER */
+    header {
+        position: fixed;
+        width: 100%;
+        padding: 15px 25px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        backdrop-filter: blur(20px);
+        background: rgba(255, 255, 255, 0.1);
+        z-index: 100;
+        box-shadow: 0 0 20px rgba(255,255,255,0.2);
+    }
+
+    header h2 {
+        font-family: 'Pacifico', cursive;
+        font-size: 32px;
+        letter-spacing: 2px;
+        color: #ffe6fa;
+        text-shadow: 0 0 10px #fff;
+    }
+
+    nav a {
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 18px;
+        color: #fff;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #fffd82;
+        text-shadow: 0 0 10px #fff;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+        font-weight: 900;
+        text-shadow: 0 0 20px #fff, 0 0 35px #ffe3ff;
+        animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-14px); }
+        100% { transform: translateY(0px); }
+    }
+
+    .hero span {
+        color: #ffffae;
+        text-shadow: 0 0 20px rgb(41, 2, 37);
+    }
+
+    .hero p {
+        margin-top: 12px;
+        max-width: 600px;
+        font-size: 22px;
+        font-weight: 300;
+    }
+
+    .btn {
+        margin-top: 25px;
+        padding: 15px 35px;
+        background: #fff;
+        color: #7c00fd;
+        font-size: 20px;
+        border-radius: 35px;
+        text-decoration: none;
+        font-weight: bold;
+        box-shadow: 0 0 20px #fff;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        transform: scale(1.1);
+        background: #ffe6ff;
+    }
+
+    /* SECTIONS */
+    .section {
+        padding: 90px 20px;
+        text-align: center;
+    }
+
+    .card {
+        background: rgba(255,255,255,0.15);
+        padding: 35px;
+        width: 85%;
+        max-width: 800px;
+        margin: auto;
+        border-radius: 25px;
+        backdrop-filter: blur(18px);
+        box-shadow: 0 0 25px rgba(255,255,255,0.3);
+        animation: fadeUp 1s ease;
+    }
+
+    @keyframes fadeUp {
+        0% { transform: translateY(30px); opacity: 0; }
+        100% { transform: translateY(0px); opacity: 1; }
+    }
+
+    h2 {
+        font-size: 40px;
+        margin-bottom: 15px;
+        text-shadow: 0 0 10px #fff;
+    }
+
+    p {
+        line-height: 1.8;
+        font-size: 19px;
+    }
+
+    /* SKILLS */
+    .skills {
+        margin-top: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .skill {
+        background: #fff;
+        color: #6c00ff;
+        padding: 12px 22px;
+        border-radius: 25px;
+        font-weight: 700;
+        box-shadow: 0 0 15px #fff;
+    }
+
+    /* PROJECTS */
+    .project-box {
+        margin-top: 20px;
+        padding: 20px;
+        background: rgba(255,255,255,0.2);
+        border-radius: 15px;
+        box-shadow: 0 0 12px rgba(255,255,255,0.3);
+    }
+
+    /* FOOTER */
+    footer {
+        margin-top: 70px;
+        padding: 20px;
+        text-align: center;
+        background: rgba(255,255,255,0.1);
+        font-size: 18px;
+        letter-spacing: 1px;
+    }
+
+</style>
+
+</head>
+<body>
+
+<header>
+    <h2>Pavithra</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <h1>Hello, I'm <span>Pavithra</span></h1>
+    <p>A Passionate Engineering Student, Web Designer & Creative Thinker</p>
+    <a href="#about" class="btn">Discover More</a>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            I'm Pavithra, a creative engineering student who loves building 
+            modern, animated, aesthetic websites.  
+            I enjoy mixing technology with beautiful design to create 
+            smooth experiences for users.
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section" id="skills">
+    <div class="card">
+        <h2>My Skills</h2>
+
+        <div class="skills">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Responsive Design</div>
+            <div class="skill">UI/UX Design</div>
+            <div class="skill">Creative Web Animations</div>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+    <div class="card">
+        <h2>My Projects</h2>
+
+        <div class="project-box">
+            <h3>🌟 Portfolio Website</h3>
+            <p>A modern animated portfolio built entirely with HTML, CSS, JS.</p>
+        </div>
+
+        <div class="project-box">
+            <h3>📱 Food Delivery Page</h3>
+            <p>A beautiful landing page design for a food delivery theme.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="section" id="achievements">
+    <div class="card">
+        <h2>Achievements</h2>
+        <p>🏅 Completed 10+ Mini Web Projects</p>
+        <p>📚 Learning UI/UX & Frontend Development</p>
+        <p>💡 Always improving my creative skills</p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+    <div class="card">
+        <h2>Contact Me</h2>
+        <p>Email: pavithra@example.com</p>
+        <p>Instagram: @pavithra_designs</p>
+    </div>
+</section>
+
+<footer>
+    © 2025 Pavithra — Creative Multi-Color Portfolio
+</footer>
+
+</body>
+</html>
